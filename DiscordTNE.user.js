@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         Discord TNE (Tenor 'n' Emotes)
 // @namespace    https://github.com/DrScarab/discord-TNE
-// @version      3.0.0
-// @description  Tenor GIF search and your servers' custom emojis & stickers inside Discord's expression picker on web Discord.
+// @version      3.0.1
+// @description  Tenor GIF search plus your servers' custom emojis and stickers inside web Discord's expression picker.
 // @author       DrScarab
 // @license      MIT
 // @homepageURL  https://github.com/DrScarab/discord-TNE
