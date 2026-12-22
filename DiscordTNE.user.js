@@ -4,7 +4,7 @@
 // @version      3.0.1
 // @description  Tenor GIF search plus your servers' custom emojis and stickers inside web Discord's expression picker.
 // @author       DrScarab
-// @license      MIT
+// @license      LicenseRef-MITNC-1.0
 // @homepageURL  https://github.com/DrScarab/discord-TNE
 // @supportURL   https://github.com/DrScarab/discord-TNE/issues
 // @updateURL    https://raw.githubusercontent.com/DrScarab/discord-TNE/main/DiscordTNE.user.js

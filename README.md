@@ -4,7 +4,7 @@
 
   [![Tampermonkey](https://img.shields.io/badge/Tampermonkey-Userscript-green?style=for-the-badge&logo=tampermonkey)](https://www.tampermonkey.net/)
   [![Version](https://img.shields.io/badge/Version-3.0.0-success?style=for-the-badge)](https://github.com/DrScarab/discord-TNE)
-  [![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
+  [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg?style=for-the-badge)](LICENSE)
 </div>
 
 <br />
@@ -107,4 +107,4 @@ Issues and PRs: https://github.com/DrScarab/discord-TNE/issues
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MITNC-1.0 — see [LICENSE](LICENSE).
